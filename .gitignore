@@ -1,0 +1,66 @@
+# ── Environment & Secrets ────────────────────────────
+.env
+.env.*
+*.env
+secrets.json
+
+# ── Python ───────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.pyc
+
+# ── Virtual Environments ─────────────────────────────
+venv/
+env/
+.venv/
+ENV/
+
+# ── Logs ─────────────────────────────────────────────
+logs/
+*.log
+
+# ── Database — SQLite ────────────────────────────────
+*.db
+*.sqlite3
+
+# ── PostgreSQL ───────────────────────────────────────
+*.sql
+*.dump
+*.backup
+*.pgdump
+pg_dump/
+database/backups/
+
+# ── Alembic (DB migrations) ──────────────────────────
+# Keep alembic.ini and env.py but ignore auto-generated versions
+# Uncomment below if you don't want to track migration files:
+# alembic/versions/
+
+# ── IDE / Editor ─────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Streamlit ────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Distribution / Build ─────────────────────────────
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# ── Testing ──────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Misc ─────────────────────────────────────────────
+*.bak
+*.tmp
